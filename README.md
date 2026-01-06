@@ -17,3 +17,4 @@ Este é um jogo simples em Python onde o jogador tenta adivinhar um número alea
 ## Tecnologias usadas
 - Python 3
 - Biblioteca `random`
+"# jogo-adivinhacao" 
