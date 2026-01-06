@@ -18,3 +18,4 @@ Este é um jogo simples em Python onde o jogador tenta adivinhar um número alea
 - Python 3
 - Biblioteca `random`
 "# jogo-adivinhacao" 
+"# jogo-adivinhacao" 
