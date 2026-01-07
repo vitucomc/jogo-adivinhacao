@@ -1,4 +1,4 @@
-# 🎮 Jogo de Adivinhação em Python
+# Jogo de Adivinhação em Python
 
 Este é um jogo simples em Python onde o jogador tenta adivinhar um número aleatório entre 1 e 10. O jogo dá dicas se o palpite é maior ou menor que o número secreto e conta quantas tentativas foram necessárias para acertar.
 
